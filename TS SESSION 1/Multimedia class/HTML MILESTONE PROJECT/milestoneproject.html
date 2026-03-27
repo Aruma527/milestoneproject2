@@ -1,0 +1,766 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" >
+    <link rel="icon" type="image/png" href="/favicon-96x96.png" sizes="96x96" />
+    <link rel="shortcut icon" href="favicon/favicon.svg" />
+    <link rel="icon" type="image/svg+xml" href="favicon/favicon.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="favicon/apple-touch-icon.png" />
+    <link rel="manifest" href="favicon/site.webmanifest" />
+    <title>MILESTONE PROJECT</title>
+
+    
+      <style>
+        header{
+          padding: 120px;
+          background-color: #051540;
+          width: 90%;
+         flex-direction: column;   
+          
+        }
+
+        @media (min-width: 768px) {
+  header { flex-direction: row; }
+}
+
+        header h1, header p{
+          color: white;
+          margin-bottom: 30px;
+        }
+
+      
+        .main-nav {
+  margin-top: 20px;
+  padding-bottom: 5px;
+  list-style: none;
+  font: 1.2em sans-serif;
+  display: flex;
+  padding: auto;
+  margin: 1px;
+  justify-content: flex-end;
+}
+
+.main-nav a {
+  padding: 0.5em 1em;
+
+}
+
+
+
+.Video{
+    justify-content: center;
+    padding-left: 400px;
+    margin: auto;
+    
+    
+    
+    
+    
+
+
+}
+  
+
+  .soft{
+
+   padding-left: 10px;
+   justify-items: center;
+   color: rgb(81, 81, 210);
+   
+  
+   }
+
+   .h1{
+         justify-content: center;
+
+
+   }
+   .over-lay{
+    
+    
+    width: 15%;
+     color: aquamarine;
+     display: block;
+     background-color: antiquewhite;
+     border: 20px;
+     font-size: 15px;
+    padding: 15px;
+     border-radius: 5%;
+     color: olivedrab;
+     cursor: pointer;
+     font-weight: bold;
+  
+   }
+
+   .container{
+    display: flex;
+    gap: 20px;
+
+   }
+   .over-lay2{
+    flex: 1;
+  
+    padding: 10px;
+
+   }
+
+   .gallery{
+    justify-items: center;
+    padding-right: 300px;
+    display: grid;
+    justify-content: center;
+    grid-template-columns: repeat(auto-fill, minmax(270px,0fr));
+    gap: 10px;
+    padding: 10px;
+    
+    
+  
+  
+   }
+
+   .gallery img{
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 15px;
+    color: #F2F7FF;
+   }
+
+   .Adult{
+        justify-content: center;
+
+   }
+
+   th{
+border: 1px solid black;
+margin: 20px;
+padding-inline-start: 20px;
+padding: 20px;
+
+        }
+
+        table{
+        border-collapse: collapse;
+  
+  font-family: sans-serif;
+  font-size: 0.8rem;
+  letter-spacing: 1px;
+
+        }
+
+        td{
+border: 1px solid black;
+letter-spacing: 2px;
+padding-inline-start: 40px;
+padding: 15px;
+
+        }
+
+        
+
+        .round{
+           justify-items: center;
+
+        }
+
+        .Rap-up{
+          justify-items: center;
+
+        }
+
+        .Rap-up h2{
+          color:rgb(81, 81, 210) ;
+        }
+             .image{
+background-color: honeydew;
+
+             }
+
+            .form-grid-container{
+              display: grid;  
+              grid-template-columns: 1fr 1fr;    
+              gap: 20px;   
+              max-width: 900px;        
+              margin: 15px;
+              padding: 20px;
+              
+
+            }
+
+            .form-group{
+
+                 display: flex;
+                 flex-direction: column;
+                
+
+
+                 
+              
+            }
+             
+            input{
+              padding: 10px;
+              margin-top: 10px;
+              width: 90%;
+              box-sizing: border-box;
+              border-radius: 4px;
+              border: 1px solid;
+
+            }
+
+            select{
+               padding: 10px;
+               margin-top: 10;
+               width: 90%;
+               box-sizing: border-box;
+               border-radius: 4px;
+               border: 1px solid;
+
+               
+
+            }
+
+            label{
+              font-weight: bold;
+              margin-bottom: 5px;
+
+
+            }
+
+            textarea{
+              resize: 20px;
+              width: 600px;
+              height: 90px;
+
+
+            }
+
+            .grand{
+              display: flex;
+              gap: 40px;
+              align-items: center;
+              border: none;
+              padding: 0;
+              margin: 0 0 20px 0;
+            }
+
+            .message-section{
+               grid-column: 1/-1;
+               width: 100%;
+
+            }
+
+            .message-section{
+              flex-basis: 100%;
+
+            }
+
+            .message-section, .grand{
+              display: block;
+              width: 85%;
+
+            }
+
+            .grand p{
+           margin-right: 10px;
+
+            }
+
+            
+            .container{
+              display: flex;
+              align-items: center;
+              gap: 8px;
+            }
+
+            legend{
+              display: block;
+              margin-bottom: 10px;
+              font-weight: bold;
+
+            }
+
+            .grand legend{
+              margin-right: 20px;
+              
+
+            }
+
+            .Blanket{
+              box-sizing: border-box;
+              size: 20px;
+              width: 30px;
+
+            }
+
+            
+
+            .arrow-icon{
+              font-size: 20px;
+              line-height: 1;
+
+            }
+
+
+            .footer-left p{
+              color: white;
+            }
+
+            a{
+              margin-right: 100px;
+              padding-right: 1px;
+              
+              padding-left: 400px;
+              padding-bottom: 5px;
+            
+
+            }
+
+            .Planet{
+              float: right;
+              margin-right: 300px;
+              
+            
+            }
+
+            .Logo-planet{
+              margin-top: -50px;
+
+            }
+            .left-button{
+              color: white;
+              background-color: blue;
+              border-radius: 8px;
+              padding: 0 20px;
+              line-height: 2.5;
+              cursor: pointer;
+            }
+
+            .right-button{
+              color: white;
+              background-color: #051540;
+              line-height: 2.5;
+              border-radius: 8px;
+              padding: 0 20px;
+              cursor: pointer;
+
+            }
+            .mass{
+              
+              justify-items: center;
+              font-size: medium;
+              font-weight: 400;
+              font-family: Georgia, 'Times New Roman', Times, serif
+            }
+
+            .fold-up{
+              padding: 30px;
+            }
+
+            .fold-up h2{
+              color: rgb(81, 81, 210);
+            }
+
+            .Table-up{
+              padding: 50px;
+              
+              margin-bottom: 60px;
+            }
+
+            .Table-up thead{
+              background-color: blue;
+              
+            }
+
+            .Table-up th{
+              background-color: lightblue;
+            }
+            .Table-up tr{
+              background-color: rgba(97, 121, 141, 0.155);
+            }
+
+            .Table-up table{
+              border-collapse: separate;
+              border-spacing: 0;
+              border: 1px solid #ccc;
+              border-radius: 15px; 
+              overflow: hidden;
+              
+            }
+
+            .mock-up{
+              padding: 50px;
+            }
+
+            .mock-up h2{
+              color: rgb(81, 81, 210);
+            }
+
+            .enter{
+              color: white;
+              background-color: blue;
+              border-radius: 8px;
+              padding: 0 15px;
+              line-height: 4;
+              width: 200px;
+              cursor: pointer;
+            
+            }
+
+          .main-footer{
+            background-color: #051540;
+            padding: 100px;
+            width: 100%;
+            
+          }
+
+          .footer-right{
+            float: right;
+          }
+
+
+          .footer-right a {
+            color: white;
+            padding-bottom: 40px;
+            
+          }
+          .footer-up {
+            color: white;
+          }
+
+          .dig-up{
+            padding-left: 100px;
+            float: right;
+          }
+
+          .footer-first{
+            color: white;
+          }
+
+        
+          
+      </style>
+</head>
+<body class="image">
+     <img src="" alt="">
+  
+     <main>
+      
+        <header>
+            <section class="Logo-planet">
+                <img src="planetLogo.png" alt="my logo" height="50" width="50">
+                
+                <!-- <img src="https://lh3.googleusercontent.com/d/1emGQN5N-CVlRnuHJRbrNEitm6s_v2-73/view?usp=sharing"> -->
+             </section>
+          
+             <section class="Planet">
+            <img src="Big planet2.png" alt="A big planet logo" height="350" width="350">
+          </section>
+ 
+                
+      <section>
+         <h1>Explore Our Solar<br>System Through Data</h1>
+      </section>
+      <section>
+        <p>Understand the planets not just by name,but by measurable<br>facts. From size and mass to gravity and density, 
+          this page<br>breaks down the solar system in a clear, data-driven way.</p>
+      </section>
+      <section class="main-button">
+        <button class="left-button">
+           Explore the Data
+        </button>     
+        <button class="right-button">Contact Us</button>
+      </section>
+      
+    </header>
+
+
+
+<section class="soft">
+    <h2>How Planetary Data Helps Us Understand Space</h2>  
+</section>
+
+   <section class="mass">
+    <p>Planetary science goes beyond Comparing <span style="color:blue;">mass, diameter, gravity,</span> and <span style="color: blue;">density,</span> 
+      we gain insight into how<br> planets form, 
+      behave, and interact within the solar system. </p>
+   </section>
+
+
+   
+
+   
+
+       <section class="Video">
+          <video width="600px" height="350px" style="border-radius: 30px;" controls>
+             <source src="https://www.pexels.com/download/video/30204792/">   
+          </video>
+
+  </section>
+
+   <section class="Rap-up">
+    <h2>Visualizing the Difference Between Planets</h2>
+       <p>Each planet in our solar system has unique physical characteristics. Visual comparisons help 
+        highlight how <br>vasity difference terrestrial planets are from gas giants and ice giants.</p>
+
+   </section>
+
+   <section class="gallery">
+    <img src="planet image one.jpeg" alt="panet image one" width="50" height="50"> 
+    <img src="planet image 2.jpeg" alt="planet image two" width="50" height="50">
+    <img src="planet image three.jpeg" alt="panet image three" width="50" height="50">
+    <img src="planet image three.jpeg" alt="planet image four" width="50" height="50">
+    <img src="planet image three.jpeg" alt="planet image five" width="50" height="50">
+    <img src="planet image three.jpeg" alt="planet image six" width="50" height="50">
+    <img src="planet image three.jpeg" alt="planet image seven" width="50" height="50">
+    <img src="planet image three.jpeg" alt="planet image eight" width="50" height="50">
+
+  </section>
+
+    <hr>
+
+   <section class="fold-up">
+
+    <h2>Planetary Facts at a Glance</h2>
+         <p>Below is a comparative table of major planets in our system. 
+          The data highlights key physical<br>properties used by astronomers and researchers worldwide</p>
+
+          <caption>
+            <strong>Data about the planets of our solar system (Planetary facts taken from NASA)</strong>
+          </caption>
+        
+      </section>
+
+      
+        
+
+   <section class="Table-up">
+      <table>
+       <thead>
+           <tr>
+            <th colspan="2"></th>
+            <th>Name</th>
+          <th>Mass (10 24kg)</th>
+          <th>Diameter (km)</th>
+              <th>Density (kg/m3)</th>
+                <th>Gravity (m/ s2)</th>
+            
+           </tr>
+       </thead>
+
+       <tbody>
+
+        <tr>
+          <th colspan="2" rowspan="4">
+            Terrestial planet
+          </th>
+           
+        
+        <th>Mercury</th>
+      <td>0.330</td>
+      <td>4,878</td>
+          <td>542/7 </td>
+           <td>3.7</td>
+        
+        </tr>
+
+        <tr>
+        <th>Venus</th>
+        <td>0.330</td>
+        <td>4,878</td>
+            <td>542/7</td>
+              <td>3.7</td>
+
+
+        </tr>
+
+        <tr>
+          <th>Earth</th>
+        <td>0.330</td>
+        <td>4,878</td>
+           <td>542/7</td>
+             <td>3.7</td>
+
+
+        </tr>
+
+        <tr>
+          <th>Mars</th>
+      <td>0.330</td>
+      <td>4,878</td>
+            <td>542/7</td>
+              <td>3.7</td>
+
+        </tr>
+
+<tr>
+  <th rowspan="4">Jovian Planets</th>
+  <th rowspan="2">Gas Giants</th>
+
+     <th>Jupiter</th>
+        <td>0.330</td>
+        <td>4,878</td>
+  <td>542/7</td>
+  <td>3.7</td>
+
+
+</tr>
+
+<tr>
+  <th>Saturn</th>
+  <td>0.330</td>
+      <td>4,878</td>
+          <td>542/7</td>
+           <td>3.7</td>
+</tr>
+
+<tr>
+  <th rowspan="2">Ice Giants</th>
+  <th>Uranus</th>
+  <td>0.330</td>
+  <td>4,878</td>
+  <td>542/7</td>
+  <td>3.7</td>
+</tr>
+
+<tr>
+  <th>Neptune</th>
+  <td>0.330</td>
+  <td>4,878</td>
+  <td>542/7</td>
+  <td>3.7</td>
+</tr>
+
+<tr>
+   <th colspan="2">Dwarf PLanet</th>
+   <th>Pluto</th>
+   <td>0.330</td>
+  <td>4,878</td>
+  <td>542/7</td>
+  <td>3.7</td>
+
+</tr>
+       </tbody>
+        
+    </table>
+ </section>
+<br>
+   <hr>
+     <section class="mock-up">
+    <h2>Have Questions About Planetary Science ?</h2>
+       <p>Interested in learning more about space,astronomy,or how planetary data is collected 
+        and analyzed?<br>Reach out and we'll get back to you. </p>
+
+     </section>  
+           <form class="form-grid-container" id="formfill">
+            
+              <section class="form-group">
+                <label for="Fullname">Fullname:*</label>
+                <input type="text" id="Fullname" placeholder="fullname" maxlength="20">
+              </section>
+            
+              <section class="form-group">
+                <label for="Email">Email:*</label>
+                <input type="email" id="Email" placeholder="example@gmail.com">
+              </section>
+                
+             
+         
+             <section class="form-group">
+              <label for="Phone Number">Phone Number:*</label>
+              <input type="text" placeholder="please enter a valid phone number" maxlength="11">
+             </section>
+
+
+
+             <section class="form-group">
+              
+              <label for="City">City:*</label>
+              <select>
+                <option>IHe-Agu Nru Nsukka</option>
+                <option>Ibagwa-Ani</option>
+                <option>Enugu-Ezike</option>
+                <option>Ede-Oballa</option>
+                <option>Nguru-Nsukka</option>
+                <option>IHe n' Owerre</option>
+                <option>Obupka</option>
+                <option>Opi-Nsukka</option>
+                <option>Odenigbo-Nsukka</option>
+                <option>Eziagu Enugu</option>
+              </select>
+
+           </section>
+
+           <section class="message-section">
+             <caption>Message*</caption>
+             <textarea class="area">
+                 
+              In just three years, Aspire has transformed 5,000+ beginners into elite, industry-ready developers.
+             </textarea>
+             <p><i>100 Characters</i></p>
+            
+            </section>
+
+                   
+           <section class="grand">
+            <legend>How should we contact you?</legend>
+            <input type="radio" name="contact" value="Phone">Phone
+            <input type="radio" name="contact" value="Email">Email
+            <input type="radio" name="contact" value="Both">Both
+
+
+           </section>
+
+           <section class="grand">
+            <legend>How did you hear about us? </legend> 
+            <input type="checkbox" name="container" value="Friend">Friend
+            <input type="checkbox" name="container" value="Ts Academy">TsAcademy
+            <input type="checkbox" name="container" value="Others">Other
+
+           </section>
+
+              <section>
+            <button class="enter">
+              Submit
+            </button>
+              </section>
+    </form>
+</main>
+
+
+<footer class="main-footer">
+  <section class="footer-first">
+    <h2>About</h2>
+    <p>Send text about what you are trying to achieve here</p>
+  </section>
+    
+  <hr>
+  
+     
+  <section class="footer-right">
+    <a class="dig-up" href="#">Privacy & Policy</a>
+    <a href="#">Terms & Conditions</a>
+  </section>
+
+
+<section class="footer-up">
+<p>©2026 Charles Aruma & co. All Rights Reserved</p>
+
+</section>
+
+<section>
+    <img src="insta.png" alt="instagram logo" width="30" height="30"> 
+    <img src="facebook.png" alt="facebook logo" width="30" height="30">
+    <img src="tiktok.png" alt="ticktok logo" width="30" height="30">
+    <img src="twitter.png" alt="twitter logo" width="30" height="30">
+    <img src="linkdin.png" alt="linkdin logo" width="30" height="30">
+    <img src="Email.png" alt="Email logo" width="30" height="30">
+
+  </section>
+ 
+</footer>
+    
+</body>
+</html>
